@@ -1,0 +1,10 @@
+
+numpy>=1.21
+# Optional: install torch for the PyTorch implementation
+# Installing torch via pip can be large; choose a wheel appropriate for your platform.
+# Example (CPU wheel): python3 -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
+fastapi
+uvicorn[standard]
+jinja2
+

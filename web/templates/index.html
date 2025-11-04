@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Deck Shuffle UI</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <h1>Deck Shuffle</h1>
+    <form action="/shuffle" method="post">
+      <label for="seed">Seed:</label>
+      <input type="number" id="seed" name="seed" value="42" />
+      <label for="backend">Backend:</label>
+      <select id="backend" name="backend">
+        <option value="numpy">numpy</option>
+        <option value="torch">torch</option>
+      </select>
+      <button type="submit">Shuffle</button>
+    </form>
+    <p>Choose backend and seed to produce a deterministic shuffle.</p>
+  </body>
+  </html>

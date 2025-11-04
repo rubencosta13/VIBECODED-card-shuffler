@@ -1,0 +1,62 @@
+{
+  "Fisher-Yates (Baseline)": {
+    "positional_entropy": 0.999351585994406,
+    "mean_hamming_distance": 51.002800280028005,
+    "normalized_hamming": 0.9808230823082309,
+    "chi_square_statistic": 2662.9512,
+    "chi_square_p_value": 0.19449724428773218,
+    "inversion_fitness": 0.9993683257918552,
+    "cycle_structure_entropy": 10.935691526702199,
+    "overall_fitness": 1.392659917463856,
+    "time_seconds": 0.8720288276672363,
+    "time_per_shuffle_ms": 0.08720288276672364
+  },
+  "Genetic Algorithm": {
+    "positional_entropy": 0.1446423779268806,
+    "mean_hamming_distance": 9.52005200520052,
+    "normalized_hamming": 0.18307792317693308,
+    "chi_square_statistic": 21560035.4112,
+    "chi_square_p_value": 0.0,
+    "inversion_fitness": 0.9986482654600302,
+    "cycle_structure_entropy": 0.8825369889931813,
+    "overall_fitness": 0.2739323872821144,
+    "time_seconds": 0.6803469657897949,
+    "time_per_shuffle_ms": 0.0680346965789795
+  },
+  "Reinforcement Learning": {
+    "positional_entropy": 0.9979203899268577,
+    "mean_hamming_distance": 50.98789878987899,
+    "normalized_hamming": 0.9805365151899805,
+    "chi_square_statistic": 10016.302399999999,
+    "chi_square_p_value": 0.0,
+    "inversion_fitness": 0.9917116138763198,
+    "cycle_structure_entropy": 11.199176015727923,
+    "overall_fitness": 1.2041989628838974,
+    "time_seconds": 92.03202390670776,
+    "time_per_shuffle_ms": 9.203202390670777
+  },
+  "Simulated Annealing": {
+    "positional_entropy": 0.9993828991376353,
+    "mean_hamming_distance": 51.008000800080005,
+    "normalized_hamming": 0.9809230923092309,
+    "chi_square_statistic": 2529.0719999999997,
+    "chi_square_p_value": 0.8407024999363247,
+    "inversion_fitness": 0.9995683257918552,
+    "cycle_structure_entropy": 10.919396834208293,
+    "overall_fitness": 1.3919045787823299,
+    "time_seconds": 303.34438824653625,
+    "time_per_shuffle_ms": 30.334438824653624
+  },
+  "Neural Network": {
+    "positional_entropy": 0.9103230200749787,
+    "mean_hamming_distance": 50.144714471447145,
+    "normalized_hamming": 0.9643214321432143,
+    "chi_square_statistic": 438166.91359999997,
+    "chi_square_p_value": 0.0,
+    "inversion_fitness": 0.9667794871794871,
+    "cycle_structure_entropy": 10.973671814038319,
+    "overall_fitness": 1.1596617062299752,
+    "time_seconds": 10.627531290054321,
+    "time_per_shuffle_ms": 1.062753129005432
+  }
+}
